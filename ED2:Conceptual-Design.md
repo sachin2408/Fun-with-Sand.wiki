@@ -22,3 +22,10 @@
 
 
 ![ed2.3](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.3.PNG)
+
+
+
+## 2.4. Black box representation:
+
+
+![ed2.4](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.4.PNG)
