@@ -37,3 +37,5 @@
 
 
 ![ed2.5](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.5.PNG)
+
+![ed2.5.2](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.6.PNG)
