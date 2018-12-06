@@ -45,6 +45,8 @@
 ## 2.6. Morphological Chart:
 
 
+![ed2.6](https://github.com/sachin2408/Fun-with-Sand/blob/master/shit.PNG)
+
 
 
 ## 2.7.  Concept Generation using Morphological Chart:
