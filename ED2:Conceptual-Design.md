@@ -29,3 +29,11 @@
 
 
 ![ed2.4](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.4.PNG)
+
+
+
+
+## 2.5. Glass box representation : 
+
+
+![ed2.5](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed2.5.PNG)
