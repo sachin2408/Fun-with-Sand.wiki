@@ -42,10 +42,14 @@
 
 
 
+## 2.6. Morphological Chart:
 
-## 2.6.  Concept Generation using Morphological Chart:
 
-Concept 1:
+
+
+## 2.7.  Concept Generation using Morphological Chart:
+
+Concept 1:A sand art vehicle having two rolling wheels with design embedded on the fore wheel and plane surface on the rear wheel which can erase the design created. It is a wireless remote-
 
 
 ![ed2.6.](https://github.com/sachin2408/Fun-with-Sand/blob/master/cd1.PNG?raw=true)
