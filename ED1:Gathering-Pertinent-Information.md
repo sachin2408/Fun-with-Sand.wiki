@@ -39,8 +39,7 @@ At just under two feet long and 15 inches wide and tall, the BeachBot can autono
 
 
 
-                                  Fig 3. BeachBot drawing an image on a beach [3]
-
+                                  
 ### Testing, Prototyping, CAD Process
 To come up with the final technical concept a lot of prototyping and testing needed to be done. The very first task was to set up a testing environment, which suited our needs. A mini test beach with 3 cubic meters of sand was set up.
 To test different wheel arrangements and robot weights the “motorized prototype” was built.
@@ -64,7 +63,7 @@ Not only is the final product beautiful, but the process of making it is a show 
 
 
 
-         Fig 4. Sand printing robot spelling out messages by making a series of dashes [4]
+         
 
 Next time you're stuck on a desert island, there's no need to scrawl your SOS in the sand with a stick -- get a robot to do it! Ivan Miranda’s sand drawing robot can print any sort of text on the beach. It's a strong improvement over a finger in the sand. The text looks a lot like a dot matrix format from the 60s and 70s, and that's for a good reason. Miranda is using a large linear actuator on large wheels, slowly moving one column at a time. It writes vertically, making indentations in the sand with a marker that drops up and picks up to fit each letter. The skinny columns give each letter maximum visibility.
 This sand drawing robot is the genius work of Ivan Miranda, a self-confessed "hyperactive You Tuber and creator" based in northern Spain, who has racked up an impressive collection of projects, including 3D-printed robots, hovercraft and even a tank.
@@ -83,7 +82,7 @@ The robot is effectively a long bar that acts kind of like a printer, rolling ac
 
 
 
-                                       Fig 5. Mandala drawn on a Sandscript [5]
+                                       
 This device uses magnets to let you control a ball with three dials, tracing patterns in the sand. It can make symmetrical mandala patterns or randomized doodles on command. Set it and let it go or make tiny adjustments continuously. Sandscript comes with two steel balls; make your selection based on what level of detail suits your design aesthetic. And when you're ready to start over, just shake it like an Etch a Sketch, and your ephemeral designs will disappear into a blank canvas of sand.
 
 ### Product Specifications
@@ -106,9 +105,7 @@ Includes Sandscript automatic sand drawing machine, 2 stainless steel balls, 1 p
 
 
 
-
-
-              Fig 6. an image of S.A.N.D[6]                                           Fig 7. CAD diagram [7]     
+  
 
 
 
@@ -124,6 +121,7 @@ DIY project regarding the need statement:
  It is automated in such a way that whenever someone comes near it starts rotating, activating a PIR - Passive Infrared sensor.  
 
 First photo shows the machine. The sand art frame is set inside a bowl which is attached to a bearing and pulley attached to a motor. In the green tea tin is the on/off switch and the PIR which turns the motor on whenever anyone comes near.
+
 ![diya](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubg.PNG?raw=true)
 
 
@@ -131,18 +129,21 @@ First photo shows the machine. The sand art frame is set inside a bowl which is 
 
 
 Second photo shows close up of geared down motor taken from a toy truck.
+
 ![2nd](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand1.PNG?raw=true)
 
 
 
 
 Third photo shows wiring to the Mosfet transistor, on/off switch, PIR, battery and motor.
+
 ![3rd](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand2.PNG?raw=true)
 
 
 
                                                                                                                                                                                            
 Fourth photo shows bowl mounted on a piece of jump rope handle with ball bearing inside, and pulley belt connecting motor pulley with bowl pulley.
+
 ![4th](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubi.PNG?raw=true)
                                                                  
 
@@ -150,6 +151,7 @@ Fourth photo shows bowl mounted on a piece of jump rope handle with ball bearing
 
 
 Fifth photo shows wiring diagram. Over here, Mosfet is used because NPN transistor doesn’t provide enough current to motor.
+
 ![5th](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand3.PNG?raw=true)
 
 
@@ -177,8 +179,7 @@ Fifth photo shows wiring diagram. Over here, Mosfet is used because NPN transist
 
                                   
 
-                              Fig 8. Arduino powered sand drawing robot [8]
-
+                             
 
 Pablo Odysseus is an autonomous bot that rakes art in the sand,
 Hacker “Ulysse” has designed an autonomous beach art rover using an Arduino Mega and a pair of Micros.
@@ -196,7 +197,7 @@ Now, Ulysse can simply program in an artistic pattern, and Pablo will take care 
 
 
 
-                                        Fig 9.  Sisyphs-Sand art table [9]
+                                       
 
 These sisyphs tables come in different sizes and are made of different materials as per the customer’s desire. Under the table is a two-motor robot (the "Sisbot") that moves a magnet which pulls a steel ball through the sand. The motors are controlled by a small Raspberry Pi computer which plays a set of path files, much like a music player plays an mp3 file. Sisyphus has no on/off switch; you simply plug it in and it automatically calibrates itself, loads a default playlist of paths, and begins playing. You can control playback – choosing favourite tracks or playlists – speed of play, and table-lighting from a mobile app or by using any browser to connect to Sisyphus with WiFi.
 All Sisbots are two axis, polar plotters. The smaller versions (for sand fields < 40" diameter) are stepper-actuated, using Trinamic drivers. Brushless servomotors / drives are used for larger versions. High-level control is done by using code written in NodeJS, running on a Raspberry Pi 3. This includes both high-level motion control routines, file handling, and serving a two-way WiFi interface.
