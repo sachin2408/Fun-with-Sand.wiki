@@ -150,7 +150,7 @@ Fourth photo shows bowl mounted on a piece of jump rope handle with ball bearing
 
 
 Fifth photo shows wiring diagram. Over here, Mosfet is used because NPN transistor doesn’t provide enough current to motor.
-
+![5th](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand3.PNG?raw=true)
 
 
 
