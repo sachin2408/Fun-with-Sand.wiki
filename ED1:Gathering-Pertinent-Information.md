@@ -247,7 +247,7 @@ The Distance Sensor:
                                                Fig 12. The distance sensor [12]
 Distance sensors send an ultrasonic signal forward and then wait to receive a bounced signal. Depending on how long the signal takes to bounce back the approximated distance to an obstacle can be calculated. This little device will be used to prevent the robot from hitting walls or other obstacles in its way.
 The Bluetooth Slave:
-
+![bluetooth](https://github.com/sachin2408/Fun-with-Sand/blob/master/bluetooth.PNG?raw=true)
                                                
 
 
