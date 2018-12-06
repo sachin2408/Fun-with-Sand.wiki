@@ -124,7 +124,7 @@ DIY project regarding the need statement:
  It is automated in such a way that whenever someone comes near it starts rotating, activating a PIR - Passive Infrared sensor.  
 
 First photo shows the machine. The sand art frame is set inside a bowl which is attached to a bearing and pulley attached to a motor. In the green tea tin is the on/off switch and the PIR which turns the motor on whenever anyone comes near.
-
+![diya](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubg.PNG?raw=true)
 
 
 
