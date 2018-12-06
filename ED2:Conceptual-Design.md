@@ -68,3 +68,4 @@ Concept 2:In this concept, the robotic arm is made to rotate using the linkage m
 ![concept2](https://github.com/sachin2408/Fun-with-Sand/blob/master/concept2.PNG)
 
 
+![cnpt2](https://github.com/sachin2408/Fun-with-Sand/blob/master/copt2a.PNG)
