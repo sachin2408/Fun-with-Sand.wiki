@@ -217,7 +217,8 @@ Software dimmable white LED lighting surrounds the sand field. Power is provided
 •	Stepper Driver Modules
 •	USB cable
 
-The Arduino board:
+### The Arduino board:
+
 ![arduino](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubm.PNG?raw=true)
 
 
@@ -227,7 +228,8 @@ The Arduino board:
                                                       
 The Arduino board is the brain of the robot, as it runs the software that controls all the other parts.
 
-The motor driver:
+### The motor driver:
+
 ![motor](https://github.com/sachin2408/Fun-with-Sand/blob/master/motor.PNG?raw=true)
 
 
@@ -238,7 +240,9 @@ The motor driver:
 The Arduino board cannot directly control a motor. The tricky part is to be able to make the motor selectively run forward or backwards, which requires swapping power and ground inputs into the motor. There is a specialized circuit called an H-Bridge that can do this, and there are several implementations of this circuit readily available for the Arduino platform.
 
 
-The USB Cable:
+### The USB Cable:
+
+
 ![usb](https://github.com/sachin2408/Fun-with-Sand/blob/master/cable.PNG?raw=true)
                                                        
 
@@ -246,19 +250,13 @@ The USB Cable:
 
 The Arduino board is connected to a computer via a USB port. The USB connection is used to upload software and also can be used as a power source when testing.
 
-Other components required:
-               Electrical components 	                Mechanical components
-1.Microcontroller	1. Chassis(aluminium/plastic/wooden)
-2.Rf module	2.Dc motors
-3.Electrical Switch	3.Valves
-4.Light-emitting diodes	4.Servo motors
-5.Electric Battery	5.Linkage
 
 
-Communication:
+
+### Communication:
 The robot can be directed the functions it can perform through our smartphones or computers using the Arduino software.
 
-Budget: 
+### Budget: 
 Looking at the market cost, quality, efficiency, built quality and user friendliness of the product, it would cost nearly Rs.3000.
 
  
