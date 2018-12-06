@@ -46,7 +46,7 @@ Based on the information gathered through interaction with client, initial surve
 2.The cost of the product should not exceed more than Rs.4000.
 3.The robot should be able to complete its task under 10 minutes.
 
-
+![6](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed1.6.PNG)
 
 
 1.3 Establish functions
