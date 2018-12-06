@@ -8,6 +8,7 @@
 ![y_axis](https://github.com/sachin2408/Fun-with-Sand/blob/master/yaxis%20clamp.PNG?raw=true)
 
 * 'Z' axis clamp.
+![z_axis](https://github.com/sachin2408/Fun-with-Sand/blob/master/zaxis%20clamp.PNG?raw=true)
 
 * sand plate resting stand. 
 ![plate](https://github.com/sachin2408/Fun-with-Sand/blob/master/plate.PNG?raw=true)
