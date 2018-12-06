@@ -27,8 +27,15 @@
  
 
 
+![BOM2](https://github.com/sachin2408/Fun-with-Sand/blob/master/BOM2.PNG?raw=true)
+
+
 
 4.CIRCUIT DIAGRAM:
+
+
+
+
 
 
 
