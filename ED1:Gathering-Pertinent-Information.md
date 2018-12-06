@@ -131,7 +131,7 @@ First photo shows the machine. The sand art frame is set inside a bowl which is 
 
 
 Second photo shows close up of geared down motor taken from a toy truck.
-
+![2nd](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand1.PNG?raw=true)
 
 
 
