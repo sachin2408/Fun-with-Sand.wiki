@@ -54,7 +54,7 @@ Not only is the final product beautiful, but the process of making it is a show 
 
 ## 2.Sand printing robot:
 
-
+![sand printing robot](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubd.PNG?raw=true)
 
 
 
