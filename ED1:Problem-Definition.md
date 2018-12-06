@@ -54,5 +54,5 @@ Based on the information gathered through interaction with client, initial surve
 2.The robot should be able to design any complicated design. 
 3.The robot should be able to judge its responsibility and work accordingly.
 
-
+![7](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed1.7.PNG)
 
