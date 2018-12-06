@@ -1,5 +1,5 @@
 # SPRINT
-## SPRINT 1:
+## SPRINT 1:The components are planned systematically with there functions.
  1. 3D modelling of,
 *'x' axis clamp.
 ![X_axis clamp](https://github.com/sachin2408/Fun-with-Sand/blob/master/xaxis%20clamp.PNG?raw=true)
@@ -15,5 +15,7 @@
   
 2. 3D Printing of the components with assembly.
  ![3d_printing](https://github.com/sachin2408/Fun-with-Sand/blob/master/3d%20printing.PNG?raw=true)
+
+3. BILL OF MATERIALS :
 
  
