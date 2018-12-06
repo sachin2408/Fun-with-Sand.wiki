@@ -69,3 +69,26 @@ Concept 2:In this concept, the robotic arm is made to rotate using the linkage m
 
 
 ![cnpt2](https://github.com/sachin2408/Fun-with-Sand/blob/master/copt2a.PNG)
+
+
+Concept 3: Automated sand designing robot which works on CNC shield , it follows the process of XY plotter . with parallel working of conveyor belt and stencil stand ,help of steaper motor and servo motor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Concept 4: Concept 4 is a sand dispensing machine. The main components of the sand dispenser are sand receptacles, the sensor disk, the select disk and the gate. The sensor disk has 4 holes where the containers are fitted through and below the sensor disk is the select disk which rotates around to select which colour sand is to be dispensed. When the select disk is oriented properly, the gates come directly under a sand receptacle. The gate rotates and the sand receptacles are opened from where the sand is dispensed.
