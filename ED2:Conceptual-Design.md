@@ -1,2 +1,5 @@
 # 2. Conceptual Design:
-## Problem Definition: 
+## Problem Definition:
+“Design an automated sand art robot that can recognize different patterns and carry out the task assigned in an efficient manner without giving any room for error. It should be able to move on its own, judging the directions and perform in a variety of environments. It should be user-friendly, easily portable and can be set up in an area of nearly 1sq meters. It should be able to perform at least 2 geometrical designs. The product should weigh around 1-2 kilograms and cost of producing it should not exceed more than Rs. 5000. Also, the robot should be able to complete the assigned task in less than 10 minutes and alert the user after the completion of the process.” 
+
+## 2.1. Use case diagram:
