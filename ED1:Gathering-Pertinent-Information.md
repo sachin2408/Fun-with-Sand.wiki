@@ -137,7 +137,7 @@ Second photo shows close up of geared down motor taken from a toy truck.
 
 
 Third photo shows wiring to the Mosfet transistor, on/off switch, PIR, battery and motor.
-
+![3rd](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand2.PNG?raw=true)
 
 
 
