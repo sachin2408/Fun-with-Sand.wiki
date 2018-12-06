@@ -10,6 +10,7 @@ More relevant to designing our project are autonomous robots that do not have fi
 
 # EXISTING SOLUTIONS:
 ## 1. Beachbot:
+![beach boat](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubb.PNG?raw=true)
 
 
 
