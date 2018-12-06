@@ -8,7 +8,7 @@
 
      Obtain the information through basic survey and customer interaction and arrive at requirements
 
-
+![2](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed1.2.PNG)
 
 
 
