@@ -240,7 +240,7 @@ The Arduino board cannot directly control a motor. The tricky part is to be able
 
 The Distance Sensor:
 
-                                              
+      ![sensor](https://github.com/sachin2408/Fun-with-Sand/blob/master/sensor.PNG?raw=true)                                        
 
 
 
