@@ -23,7 +23,7 @@
     1.2. Prioritize the identified design objectives
          Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-
+![4](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed1.4.PNG)
 
 
 
