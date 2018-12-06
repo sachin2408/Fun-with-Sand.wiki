@@ -219,7 +219,7 @@ Software dimmable white LED lighting surrounds the sand field. Power is provided
 •	USB cable
 
 The Arduino board:
-
+![arduino](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubm.PNG?raw=true)
 
 
 
