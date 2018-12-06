@@ -18,5 +18,9 @@
 
 
 3. BILL OF MATERIALS :
+
+
+
+
 ![BOM](https://github.com/sachin2408/Fun-with-Sand/blob/master/BOM.PNG?raw=true)
  
