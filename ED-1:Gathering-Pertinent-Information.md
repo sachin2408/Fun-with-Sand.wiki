@@ -1,14 +1,14 @@
-### 1.1. Need Statement:
+# 1.1. Need Statement:
 Sand art is becoming famous day by day. A robot manufacturing company is looking forward to showcase their product in an upcoming sand art exhibition by exhibiting a sand drawing robot. 
 
-### 1.2. GATHERING PERTINENT INFORMATION 
+# 1.2. GATHERING PERTINENT INFORMATION 
 Sand art is the practice of modelling sand into an artistic form. It involves varied techniques, materials and has embraced an array of subject matters. Lately, this art is gaining a lot of popularity. Robots are rapidly occupying various fields and field of art is one of them.
 
-# Sand drawing machine:
+### Sand drawing machine:
 Similar concepts of integrating art and engineering have been implemented before, where the robot is programmed to create a piece of art. Most robots working with sand have defined areas where the robot would interact with the sand (i.e. a sandbox), where the sand is manipulated by pushing or drawing in the sand. 
 More relevant to designing our project are autonomous robots that do not have fixed areas where they work in, can align and position themselves fairly accurately, and are light and portable.
 
-### EXISTING SOLUTIONS:
+# EXISTING SOLUTIONS:
 ## 1. Beachbot:
 
 
@@ -23,7 +23,7 @@ More relevant to designing our project are autonomous robots that do not have fi
                                      Fig 2. BeachBot-the first autonomous sand art robot [2]
 
 
-# Technical Concept
+### Technical Concept
 The Beach-bot is 60 cm in length and 40 cm in both width and height. To provide maximal mobility and enough robustness a 3-wheel arrangement with differential drive back wheels and a steered wheel in the front is used.
 Engineers used a thin but durable aluminium chassis sealed with rubber gaskets to prevent sand from infiltrating the internal machinery. The artistic action takes place at the back of the BeachBot, which is where the mechanized rake is mounted. It has seven points that can be raised and lowered independently by a series of servos. This allows the robot to vary the thickness of the lines it leaves in the sand. It’s an efficient little robot, but it’s the brains behind the shell that make it special.
 To be able to draw precisely the BeachBot needs accurate localization. The concept consists of a laser scanner mounted on the robot plus reflective poles, marking the border of the drawing field. 
@@ -40,15 +40,15 @@ At just under two feet long and 15 inches wide and tall, the BeachBot can autono
 
                                   Fig 3. BeachBot drawing an image on a beach [3]
 
-# Testing, Prototyping, CAD Process
+### Testing, Prototyping, CAD Process
 To come up with the final technical concept a lot of prototyping and testing needed to be done. The very first task was to set up a testing environment, which suited our needs. A mini test beach with 3 cubic meters of sand was set up.
 To test different wheel arrangements and robot weights the “motorized prototype” was built.
 To come up with an optimal mechanical solution for the drawing tool a lot of prototypes were build. (e.g. early rake prototype).
 
-# Limitations
+### Limitations
 The BeachBot does have some limitations. Reflective poles must be placed on the beach by humans to define the canvas the robot draws on. Fine motor controls don't mix well with sand and salty surf, so in addition to building rubberized seals into the design to protect the sensitive internal workings.
 
-# Conclusion
+### Conclusion
 Not only is the final product beautiful, but the process of making it is a show of its own. It’s not every day you see turtle robots making sand art. This is the sort of thing that Disney might use for promotion or in future robotic technologies in its parks. However, the real value of the BeachBot research is in robotic path finding. In this case, it was applied to sand art, but the process of making a machine aware of where it is and how to get to a different location without being directly controlled every step of the way is important. It has potential applications in search and rescue, self-driving cars, and home automation.
 
 ## 2.Sand printing robot:
@@ -85,7 +85,7 @@ The robot is effectively a long bar that acts kind of like a printer, rolling ac
                                        Fig 5. Mandala drawn on a Sandscript [5]
 This device uses magnets to let you control a ball with three dials, tracing patterns in the sand. It can make symmetrical mandala patterns or randomized doodles on command. Set it and let it go or make tiny adjustments continuously. Sandscript comes with two steel balls; make your selection based on what level of detail suits your design aesthetic. And when you're ready to start over, just shake it like an Etch a Sketch, and your ephemeral designs will disappear into a blank canvas of sand.
 
-# Product Specifications
+### Product Specifications
 Sandscript - Automatic Sand Drawing Machine
 It is a ThinkGeek creation & exclusive
 It designs mesmerizing sand drawings with magically magnetic zen garden
@@ -111,7 +111,7 @@ Includes Sandscript automatic sand drawing machine, 2 stainless steel balls, 1 p
 
 
 
-# Sand dispensing
+### Sand dispensing
  The main components in the sand dispensing system from top to bottom are the sand canisters, the canister plate, the six servo motors controlling sand flow, the collecting funnel, exit tube, and the nozzle.
  The sand is held in 6 containers on the robot, with each container holding different pre-colored sand (i.e. blue, red, yellow, black, green, and white). These receptacles are placed in a 2x3 formation, and are placed above the canister deck. 
 The canister deck has 6 holes where the containers are fitted through. Tubes are attached to each sand canister, and sand flows through these tubes is controlled by servo motors that change the position of the tubes. 
@@ -203,13 +203,13 @@ Software dimmable white LED lighting surrounds the sand field. Power is provided
  
 ## Components that may be required for the project:
 
-# Features that our robot should have:
+### Features that our robot should have:
 •	It should be easy to assemble and disassemble.
 •	It should have a mode in which it is able to move on its own.
 •	It should have a mode in which it can be fully controlled by us.
 •	It should be easily customisable.
 
-# With the above feature list in hand, components that might be required are:
+### With the above feature list in hand, components that might be required are:
 •	Arduino board
 •	Motor controller
 •	Distance sensor
@@ -217,7 +217,7 @@ Software dimmable white LED lighting surrounds the sand field. Power is provided
 •	Prototyping board and cables
 •	USB cable
 
-# The Arduino board:
+The Arduino board:
 
 
 
