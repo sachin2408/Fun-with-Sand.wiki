@@ -65,3 +65,6 @@ Concept 1:A sand art vehicle having two rolling wheels with design embedded on t
 Concept 2:In this concept, the robotic arm is made to rotate using the linkage mechanism which in turn rotates the metal ball placed on the table covered with sand. The metal ball when rotates creates the design required by the user on the sand.
 
 
+![concept2](https://github.com/sachin2408/Fun-with-Sand/blob/master/concept2.PNG)
+
+
