@@ -31,7 +31,7 @@ To be able to draw precisely the BeachBot needs accurate localization. The conce
 Smart software is used to transform images into sand art as well as to control the robot's movement to ensure a spectacular drawing process.
 At just under two feet long and 15 inches wide and tall, the BeachBot can autonomously fill a 30-square-foot area of sand with images from the "Lion King" or "Finding Nemo" in under 10 minutes as shown in figure.3.
 
-
+![beach boat](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubc.PNG?raw=true)
 
 
 
