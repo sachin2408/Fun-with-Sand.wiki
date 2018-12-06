@@ -21,7 +21,7 @@ More relevant to designing our project are autonomous robots that do not have fi
 
 
 
-                                     Fig 2. BeachBot-the first autonomous sand art robot [2]
+                                     
 
 
 ### Technical Concept
