@@ -14,8 +14,7 @@
 ![plate](https://github.com/sachin2408/Fun-with-Sand/blob/master/plate.PNG?raw=true)
   
 2. 3D Printing of the components with assembly.
- ![3d_printing](https://github.com/sachin2408/Fun-with-Sand/blob/master/3d%.PNG?raw=true)
-
+ 
 3. BILL OF MATERIALS :
-![BOM](https://github.com/sachin2408/Fun-with-Sand/blob/master/BOM.PNG?raw=true)
+
  
