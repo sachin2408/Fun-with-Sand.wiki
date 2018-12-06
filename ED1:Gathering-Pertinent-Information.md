@@ -258,7 +258,7 @@ The easiest way to control the robot from a smartphone is via the Bluetooth seri
 
 
 The USB Cable:
-
+![usb](https://github.com/sachin2408/Fun-with-Sand/blob/master/cable.PNG?raw=true)
                                                        
 
 
