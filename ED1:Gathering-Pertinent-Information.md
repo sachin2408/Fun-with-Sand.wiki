@@ -229,7 +229,7 @@ The Arduino board:
 The Arduino board is the brain of the robot, as it runs the software that controls all the other parts.
 
 The motor driver:
-
+![motor](https://github.com/sachin2408/Fun-with-Sand/blob/master/motor.PNG?raw=true)
 
 
 
