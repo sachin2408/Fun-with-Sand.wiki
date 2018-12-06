@@ -115,13 +115,13 @@ Includes Sandscript automatic sand drawing machine, 2 stainless steel balls, 1 p
 The canister deck has 6 holes where the containers are fitted through. Tubes are attached to each sand canister, and sand flows through these tubes is controlled by servo motors that change the position of the tubes. 
 Sand that falls through the tubes is collected in a common funnel. The exit tube attached to the base of the funnel delivers the sand to the nozzle. The current design of the nozzle is an overhanging hood that focuses the incoming sand into a square pixel. 
  
-DIY project regarding the need statement:
- AUTOMATIC SAND ART MACHINE by JimRD (instructables.com):
+## DIY project regarding the need statement:
+###  AUTOMATIC SAND ART MACHINE by JimRD (instructables.com):
 
  It is automated in such a way that whenever someone comes near it starts rotating, activating a PIR - Passive Infrared sensor.  
 
-First photo shows the machine. The sand art frame is set inside a bowl which is attached to a bearing and pulley attached to a motor. In the green tea tin is the on/off switch and the PIR which turns the motor on whenever anyone comes near.
 
+First photo shows the machine. The sand art frame is set inside a bowl which is attached to a bearing and pulley attached to a motor. In the green tea tin is the on/off switch and the PIR which turns the motor on whenever anyone comes near.
 ![diya](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubg.PNG?raw=true)
 
 
@@ -129,7 +129,6 @@ First photo shows the machine. The sand art frame is set inside a bowl which is 
 
 
 Second photo shows close up of geared down motor taken from a toy truck.
-
 ![2nd](https://github.com/sachin2408/Fun-with-Sand/blob/master/sand1.PNG?raw=true)
 
 
@@ -207,16 +206,15 @@ Software dimmable white LED lighting surrounds the sand field. Power is provided
 
 ### Features that our robot should have:
 •	It should be easy to assemble and disassemble.
-•	It should have a mode in which it is able to move on its own.
-•	It should have a mode in which it can be fully controlled by us.
+•	It should be modified in a way that it can be fully controlled by us.
 •	It should be easily customisable.
 
 ### With the above feature list in hand, components that might be required are:
 •	Arduino board
-•	Motor controller
-•	Distance sensor
-•	Bluetooth slave
-•	Prototyping board and cables
+•	CNC shield
+•	Stepper Motor
+•	Servo Motor
+•	Stepper Driver Modules
 •	USB cable
 
 The Arduino board:
@@ -226,7 +224,7 @@ The Arduino board:
 
 
 
-                                        Fig 10. The Arduino board [10]              
+                                                      
 The Arduino board is the brain of the robot, as it runs the software that controls all the other parts.
 
 The motor driver:
@@ -236,26 +234,8 @@ The motor driver:
 
 
 
-                                             Fig 11. The motor driver [11]
+                                             
 The Arduino board cannot directly control a motor. The tricky part is to be able to make the motor selectively run forward or backwards, which requires swapping power and ground inputs into the motor. There is a specialized circuit called an H-Bridge that can do this, and there are several implementations of this circuit readily available for the Arduino platform.
-
-The Distance Sensor:
-
-      ![sensor](https://github.com/sachin2408/Fun-with-Sand/blob/master/sensor.PNG?raw=true)
-
-
-
-                                               Fig 12. The distance sensor [12]
-Distance sensors send an ultrasonic signal forward and then wait to receive a bounced signal. Depending on how long the signal takes to bounce back the approximated distance to an obstacle can be calculated. This little device will be used to prevent the robot from hitting walls or other obstacles in its way.
-The Bluetooth Slave:
-![bluetooth](https://github.com/sachin2408/Fun-with-Sand/blob/master/bluetooth.PNG?raw=true)
-                                               
-
-
-
-
-                                          Fig 13. The Bluetooth slave [13]      
-The easiest way to control the robot from a smartphone is via the Bluetooth serial interface that all modern smartphones have. The phone will act as a master, so a Bluetooth slave is needed for the robot.
 
 
 The USB Cable:
@@ -264,8 +244,6 @@ The USB Cable:
 
 
 
-
-                                                  Fig 14. USB cable [14]
 The Arduino board is connected to a computer via a USB port. The USB connection is used to upload software and also can be used as a power source when testing.
 
 Other components required:
@@ -281,7 +259,7 @@ Communication:
 The robot can be directed the functions it can perform through our smartphones or computers using the Arduino software.
 
 Budget: 
-Looking at the market cost, quality, efficiency, built quality and user friendliness of the product, it would cost nearly Rs.5000.
+Looking at the market cost, quality, efficiency, built quality and user friendliness of the product, it would cost nearly Rs.3000.
 
  
 
