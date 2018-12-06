@@ -167,7 +167,7 @@ Fifth photo shows wiring diagram. Over here, Mosfet is used because NPN transist
 
 ## Pablo Odysseus-Arduino powered sand drawing robot:
 
-
+![pablo](https://github.com/sachin2408/Fun-with-Sand/blob/master/githubh.PNG?raw=true)
 
 
 
