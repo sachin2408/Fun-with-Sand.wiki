@@ -85,7 +85,7 @@ Concept 3: Automated sand designing robot which works on CNC shield , it follows
 
 
 
-
+![cpt3](https://github.com/sachin2408/Fun-with-Sand/blob/master/copt3a.PNG)
 
 
 
