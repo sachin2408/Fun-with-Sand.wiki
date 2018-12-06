@@ -48,3 +48,4 @@
 Concept 1:
 
 
+![ed2.6.](https://github.com/sachin2408/Fun-with-Sand/blob/master/cd1.PNG?raw=true)
