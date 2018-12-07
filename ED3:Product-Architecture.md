@@ -26,6 +26,7 @@ The selected concept is the xy plotter using cnc shield
 
 3.1. Functional Structure:
 
+![ed3.2](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed3.3.PNG?raw=true)
 
 
 
