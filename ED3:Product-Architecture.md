@@ -16,6 +16,8 @@
 The selected concept is the xy plotter using cnc shield  
 
 
+![selected](https://github.com/sachin2408/Fun-with-Sand/blob/master/concept3.PNG?raw=true)
+
 
 
 
