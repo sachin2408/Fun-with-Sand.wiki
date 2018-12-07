@@ -36,7 +36,7 @@ The selected concept is the xy plotter using cnc shield
 3.	Display and Notification system
 
 
-
+![ed3.3](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed3.4.PNG?raw=true)
 
 
 
