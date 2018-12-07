@@ -40,4 +40,4 @@ The selected concept is the xy plotter using cnc shield
 
 
 
-## 3.5. Interaction Details between the subsystems:
+![sub1](https://github.com/sachin2408/Fun-with-Sand/blob/master/ed3.5.PNG?raw=true)
