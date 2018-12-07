@@ -7,6 +7,8 @@
 
 ## PUGH Chart:
 
+![pug chart](https://github.com/sachin2408/Fun-with-Sand/blob/master/pd3.2.PNG?raw=true)
+
 
 
 
